@@ -36,6 +36,6 @@
   <a href="https://velog.io/@jundevcodes/posts">Velog</a> •
   <a href="https://instagram.com/jun._.ddongpari/">Instagram</a> •
   <a href="mailto:jundevcodes@gmail.com">Email</a> •
-  <a href="">Portfolio - Not yet</a>
+  <a href="https://jundevcodes.info/">Portfolio</a>
 </p>
 
